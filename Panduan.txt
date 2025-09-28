@@ -1,0 +1,5 @@
+1. Ambil dari github
+2. npm install atau npm i
+3. jalankan dengan npm start
+4. buat database dengan nama products dan collection namanya juga products di mongo db dan import file ecommerce_db.json
+5. cek ecommerce_app_node_js.postman_collection.json dan masukkan ke postman

@@ -1,0 +1,51 @@
+{
+	"info": {
+		"_postman_id": "c4f1e074-962f-4598-af6c-f18cc9dae17b",
+		"name": "ecommerce_app_nod_js",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "21800205"
+	},
+	"item": [
+		{
+			"name": "get_products",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_products_id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/products/68d8b2c06792826f69141d69",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"products",
+						"68d8b2c06792826f69141d69"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
